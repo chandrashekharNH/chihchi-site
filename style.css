@@ -79,3 +79,17 @@ footer {
   border-top: 1px solid var(--border);
 }
 footer a { color: var(--muted); }
+
+a.button {
+  display: inline-block;
+  padding: 0.6em 1.2em;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+a.button:hover { filter: brightness(1.08); }
+@media (prefers-color-scheme: dark) {
+  a.button { color: #10331f; }
+}
